@@ -9,6 +9,7 @@ import {
 } from "react-router-dom";
 import Layout from './Components/Layout';
 import AddProduct from './Pages/AddProduct';
+import Register from './Pages/Register';
 
 const router = createBrowserRouter([
   {
@@ -16,7 +17,8 @@ const router = createBrowserRouter([
     errorElement: <Page404 />,
     children:[
       { path:"/", element: <Home />},
-      { path: "addProduct", element: <AddProduct />}
+      { path: "addProduct", element: <AddProduct />},
+      { path: "register", element:<Register /> }
     ],
   },
 ]);

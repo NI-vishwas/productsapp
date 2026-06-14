@@ -3,7 +3,7 @@ import { Col, Container, Row } from "react-bootstrap";
 import Button from "react-bootstrap/Button";
 import Modal from "react-bootstrap/Modal";
 
-export default function ({ selectedProduct, show, handleClose }) {
+export default function ProductModal({ selectedProduct, show, handleClose }) {
   if (show) {
     return (
       <Modal show={show} onHide={handleClose}>
